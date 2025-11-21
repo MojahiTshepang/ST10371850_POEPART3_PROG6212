@@ -1,0 +1,119 @@
+﻿@model CMCS.Models.Claim
+
+@{
+    ViewData["Title"] = "Edit Claim";
+}
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-warning text-white">
+                    <h3 class="card-title mb-0">
+                        <i class="fas fa-edit me-2"></i>
+                        Edit Claim #@Model.ClaimID
+                    </h3>
+                </div>
+                <div class="card-body">
+                    <form asp-action="Edit" method="post" enctype="multipart/form-data">
+                        <input type="hidden" asp-for="ClaimID" />
+
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label asp-for="TotalHours" class="form-label fw-bold">
+                                        <i class="fas fa-clock me-1"></i>Total Hours Worked
+                                    </label>
+                                    <input asp-for="TotalHours" class="form-control" />
+                                    <span asp-validation-for="TotalHours" class="text-danger"></span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label asp-for="HourlyRate" class="form-label fw-bold">
+                                        <i class="fas fa-dollar-sign me-1"></i>Hourly Rate (R)
+                                    </label>
+                                    <input asp-for="HourlyRate" class="form-control" />
+                                    <span asp-validation-for="HourlyRate" class="text-danger"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Notes" class="form-label fw-bold">
+                                <i class="fas fa-sticky-note me-1"></i>Additional Notes
+                            </label>
+                            <textarea asp-for="Notes" class="form-control" rows="4"></textarea>
+                            <span asp-validation-for="Notes" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-bold">
+                                <i class="fas fa-paperclip me-1"></i>Add Supporting Documents
+                            </label>
+                            <input type="file" name="files" class="form-control" multiple
+                                   accept=".pdf,.docx,.xlsx,.doc,.xls" />
+                            <div class="form-text">
+                                Upload additional supporting documents (PDF, DOCX, XLSX only). Max 10MB per file.
+                            </div>
+                        </div>
+
+                        <!-- Auto-calculated total amount display -->
+                        <div class="alert alert-info">
+                            <h6 class="alert-heading">
+                                <i class="fas fa-calculator me-1"></i>Claim Summary
+                            </h6>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <strong>Hours:</strong> <span id="hours-display">@Model.TotalHours</span>
+                                </div>
+                                <div class="col-md-6">
+                                    <strong>Rate:</strong> R<span id="rate-display">@Model.HourlyRate.ToString("F2")</span>
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="text-center">
+                                <h5 class="mb-0">
+                                    <strong>Total Amount: R<span id="total-amount">@Model.TotalAmount.ToString("F2")</span></strong>
+                                </h5>
+                            </div>
+                        </div>
+
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                            <a asp-action="Details" asp-route-id="@Model.ClaimID" class="btn btn-secondary me-md-2">
+                                <i class="fas fa-times me-1"></i>Cancel
+                            </a>
+                            <button type="submit" class="btn btn-warning btn-lg">
+                                <i class="fas fa-save me-1"></i>Update Claim
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        $(document).ready(function() {
+            function calculateTotal() {
+                var hours = parseFloat($('#TotalHours').val()) || 0;
+                var rate = parseFloat($('#HourlyRate').val()) || 0;
+                var total = hours * rate;
+
+                $('#hours-display').text(hours.toFixed(1));
+                $('#rate-display').text(rate.toFixed(2));
+                $('#total-amount').text(total.toFixed(2));
+            }
+
+            $('#TotalHours, #HourlyRate').on('input', calculateTotal);
+        });
+    </script>
+}

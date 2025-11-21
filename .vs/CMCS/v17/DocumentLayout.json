@@ -1,0 +1,787 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\academicmanager\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\academicmanager\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\academicmanager\\approveusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\academicmanager\\approveusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\models\\claimapproval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:models\\claimapproval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\controllers\\academicmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:controllers\\academicmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\academicmanager\\usermanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\academicmanager\\usermanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\academicmanager\\approveprogrammecoordinators.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\academicmanager\\approveprogrammecoordinators.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\academicmanager\\approve.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\academicmanager\\approve.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\models\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:models\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\claim\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\claim\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\models\\lecturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:models\\lecturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\controllers\\claimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:controllers\\claimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\claim\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\claim\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\claim\\submit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\claim\\submit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\claim\\myclaims.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\claim\\myclaims.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\claim\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\claim\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\claims\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\claims\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\claims\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\claims\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\services\\iclaimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:services\\iclaimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\lecturer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\lecturer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\controllers\\lecturercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:controllers\\lecturercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\models\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:models\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\admin\\manageusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\admin\\manageusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\admin\\approveusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\admin\\approveusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\admin\\adduser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\admin\\adduser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\controllers\\programmecoordinatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:controllers\\programmecoordinatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\models\\claimstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:models\\claimstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\programmecoordinator\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\programmecoordinator\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lex\\Videos\\CMCS2\\CMCS\\Views\\HR\\Dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lex\\Videos\\CMCS2\\CMCS\\Controllers\\HRController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\shared\\layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\shared\\layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\migrations\\20250918161254_initialcommit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:migrations\\20250918161254_initialcommit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\cmcs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:cmcs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|c:\\users\\lab_services_student\\desktop\\prog6212_poepart2_st10371850-main1\\prog6212_poepart2_st10371850-main\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{922A708E-5473-4FED-975F-BB5C93AE7682}|CMCS.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwCkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T17:08:48.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Submit.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claim\\Submit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Claim\\Submit.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claim\\Submit.cshtml",
+              "RelativeToolTip": "Views\\Claim\\Submit.cshtml",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAcwHsAAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T10:12:41.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAwwMUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T17:00:52.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claim\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Claim\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claim\\Index.cshtml",
+              "RelativeToolTip": "Views\\Claim\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T11:48:21.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\AcademicManager\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\AcademicManager\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\AcademicManager\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\AcademicManager\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T16:21:37.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AcademicManagerController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\AcademicManagerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AcademicManagerController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\AcademicManagerController.cs",
+              "RelativeToolTip": "Controllers\\AcademicManagerController.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAiwL4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:36:55.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAiwCEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:38:03.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClaimApproval.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\ClaimApproval.cs",
+              "RelativeDocumentMoniker": "Models\\ClaimApproval.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\ClaimApproval.cs",
+              "RelativeToolTip": "Models\\ClaimApproval.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:48:03.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAcwGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T16:24:20.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApproveUsers.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\AcademicManager\\ApproveUsers.cshtml",
+              "RelativeDocumentMoniker": "Views\\AcademicManager\\ApproveUsers.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\AcademicManager\\ApproveUsers.cshtml",
+              "RelativeToolTip": "Views\\AcademicManager\\ApproveUsers.cshtml",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAcwJcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T13:57:23.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApproveProgrammeCoordinators.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\AcademicManager\\ApproveProgrammeCoordinators.cshtml",
+              "RelativeDocumentMoniker": "Views\\AcademicManager\\ApproveProgrammeCoordinators.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\AcademicManager\\ApproveProgrammeCoordinators.cshtml",
+              "RelativeToolTip": "Views\\AcademicManager\\ApproveProgrammeCoordinators.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAcwEcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T13:47:00.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserManagement.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\AcademicManager\\UserManagement.cshtml",
+              "RelativeDocumentMoniker": "Views\\AcademicManager\\UserManagement.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\AcademicManager\\UserManagement.cshtml",
+              "RelativeToolTip": "Views\\AcademicManager\\UserManagement.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwDMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T13:58:20.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClaimController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\ClaimController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClaimController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\ClaimController.cs",
+              "RelativeToolTip": "Controllers\\ClaimController.cs",
+              "ViewState": "AgIAAJcBAAAAAAAAAAA2wLwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T10:03:18.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Claim.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\Claim.cs",
+              "RelativeDocumentMoniker": "Models\\Claim.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\Claim.cs",
+              "RelativeToolTip": "Models\\Claim.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwBkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:46:22.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Approve.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\AcademicManager\\Approve.cshtml",
+              "RelativeDocumentMoniker": "Views\\AcademicManager\\Approve.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\AcademicManager\\Approve.cshtml",
+              "RelativeToolTip": "Views\\AcademicManager\\Approve.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwDUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T13:46:14.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MyClaims.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claim\\MyClaims.cshtml",
+              "RelativeDocumentMoniker": "Views\\Claim\\MyClaims.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claim\\MyClaims.cshtml",
+              "RelativeToolTip": "Views\\Claim\\MyClaims.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T11:47:13.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ClaimService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Services\\ClaimService.cs",
+              "RelativeDocumentMoniker": "Services\\ClaimService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Services\\ClaimService.cs",
+              "RelativeToolTip": "Services\\ClaimService.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAiwHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T10:10:42.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IClaimService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Services\\IClaimService.cs",
+              "RelativeDocumentMoniker": "Services\\IClaimService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Services\\IClaimService.cs",
+              "RelativeToolTip": "Services\\IClaimService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T10:15:48.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Lecturer.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\Lecturer.cs",
+              "RelativeDocumentMoniker": "Models\\Lecturer.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\Lecturer.cs",
+              "RelativeToolTip": "Models\\Lecturer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:50:55.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:38:24.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claim\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Claim\\Details.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claim\\Details.cshtml",
+              "RelativeToolTip": "Views\\Claim\\Details.cshtml",
+              "ViewState": "AgIAAHgBAAAAAAAAAADwv5sBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T11:47:16.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claim\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Claim\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claim\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Claim\\Edit.cshtml",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAcwHYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T12:06:10.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Lecturer\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Lecturer\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Lecturer\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Lecturer\\Dashboard.cshtml",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAiwLkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T16:22:41.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Document.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\Document.cs",
+              "RelativeDocumentMoniker": "Models\\Document.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\Document.cs",
+              "RelativeToolTip": "Models\\Document.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:48:53.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claims\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Claims\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claims\\Create.cshtml",
+              "RelativeToolTip": "Views\\Claims\\Create.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T17:13:37.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claims\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Claims\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Claims\\Index.cshtml",
+              "RelativeToolTip": "Views\\Claims\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAcwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T16:24:54.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\ViewModels\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\DashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\ViewModels\\DashboardViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\DashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:58:31.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LecturerController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\LecturerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LecturerController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\LecturerController.cs",
+              "RelativeToolTip": "Controllers\\LecturerController.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAiwI8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:40:10.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProgrammeCoordinatorController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\ProgrammeCoordinatorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProgrammeCoordinatorController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\ProgrammeCoordinatorController.cs",
+              "RelativeToolTip": "Controllers\\ProgrammeCoordinatorController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAkwH0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:41:29.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAiwJAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T10:04:44.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AddUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Admin\\AddUser.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\AddUser.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Admin\\AddUser.cshtml",
+              "RelativeToolTip": "Views\\Admin\\AddUser.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T10:38:39.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ManageUsers.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Admin\\ManageUsers.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ManageUsers.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Admin\\ManageUsers.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ManageUsers.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAcwEEAAACQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T10:38:41.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ApproveUsers.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Admin\\ApproveUsers.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ApproveUsers.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Admin\\ApproveUsers.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ApproveUsers.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwGgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T10:42:36.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T16:23:38.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:51:28.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BaseController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "Controllers\\BaseController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T10:14:39.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ClaimStatus.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\ClaimStatus.cs",
+              "RelativeDocumentMoniker": "Models\\ClaimStatus.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Models\\ClaimStatus.cs",
+              "RelativeToolTip": "Models\\ClaimStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T10:11:41.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\ProgrammeCoordinator\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProgrammeCoordinator\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\ProgrammeCoordinator\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\ProgrammeCoordinator\\Dashboard.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswBYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T16:22:04.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Shared\\Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Layout.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Shared\\Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAswDEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T17:01:49.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowA8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-19T10:15:45.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lex\\Videos\\CMCS2\\CMCS\\Views\\HR\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Lex\\Videos\\CMCS2\\CMCS\\Views\\HR\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Lex\\Videos\\CMCS2\\CMCS\\Views\\HR\\Dashboard.cshtml",
+              "RelativeToolTip": "..\\..\\..\\..\\Lex\\Videos\\CMCS2\\CMCS\\Views\\HR\\Dashboard.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T16:18:01.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "HRController.cs",
+              "DocumentMoniker": "C:\\Users\\Lex\\Videos\\CMCS2\\CMCS\\Controllers\\HRController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Lex\\Videos\\CMCS2\\CMCS\\Controllers\\HRController.cs",
+              "ToolTip": "C:\\Users\\Lex\\Videos\\CMCS2\\CMCS\\Controllers\\HRController.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Lex\\Videos\\CMCS2\\CMCS\\Controllers\\HRController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T16:39:13.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20250918161254_initialcommit.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Migrations\\20250918161254_initialcommit.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250918161254_initialcommit.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Migrations\\20250918161254_initialcommit.cs",
+              "RelativeToolTip": "Migrations\\20250918161254_initialcommit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:12:55.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-18T15:50:08.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Dashboard.cshtml",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAkwHoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T16:59:44.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CMCS.csproj",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\CMCS.csproj",
+              "RelativeDocumentMoniker": "CMCS.csproj",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\CMCS.csproj",
+              "RelativeToolTip": "CMCS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-18T16:01:27.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:04:03.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG6212_POEPART2_ST10371850-main1\\PROG6212_POEPART2_ST10371850-main\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T17:05:33.836Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

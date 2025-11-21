@@ -1,0 +1,1263 @@
+/workspaces/as/bin/Debug/net8.0/appsettings.Development.json
+/workspaces/as/bin/Debug/net8.0/appsettings.json
+/workspaces/as/bin/Debug/net8.0/CMCS.staticwebassets.runtime.json
+/workspaces/as/bin/Debug/net8.0/CMCS
+/workspaces/as/bin/Debug/net8.0/CMCS.deps.json
+/workspaces/as/bin/Debug/net8.0/CMCS.runtimeconfig.json
+/workspaces/as/bin/Debug/net8.0/CMCS.dll
+/workspaces/as/bin/Debug/net8.0/CMCS.pdb
+/workspaces/as/bin/Debug/net8.0/Azure.Core.dll
+/workspaces/as/bin/Debug/net8.0/Azure.Identity.dll
+/workspaces/as/bin/Debug/net8.0/Humanizer.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.AspNetCore.Razor.Language.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.Build.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.Build.Framework.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Features.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.CodeAnalysis.Elfie.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.CodeAnalysis.Features.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.CodeAnalysis.Razor.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.CodeAnalysis.Scripting.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.DiaSymReader.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.DotNet.Scaffolding.Shared.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.NET.StringTools.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.VisualStudio.Web.CodeGeneration.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+/workspaces/as/bin/Debug/net8.0/dotnet-aspnet-codegenerator-design.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+/workspaces/as/bin/Debug/net8.0/Microsoft.Win32.SystemEvents.dll
+/workspaces/as/bin/Debug/net8.0/Mono.TextTemplating.dll
+/workspaces/as/bin/Debug/net8.0/Newtonsoft.Json.dll
+/workspaces/as/bin/Debug/net8.0/NuGet.Common.dll
+/workspaces/as/bin/Debug/net8.0/NuGet.Configuration.dll
+/workspaces/as/bin/Debug/net8.0/NuGet.DependencyResolver.Core.dll
+/workspaces/as/bin/Debug/net8.0/NuGet.Frameworks.dll
+/workspaces/as/bin/Debug/net8.0/NuGet.LibraryModel.dll
+/workspaces/as/bin/Debug/net8.0/NuGet.Packaging.dll
+/workspaces/as/bin/Debug/net8.0/NuGet.ProjectModel.dll
+/workspaces/as/bin/Debug/net8.0/NuGet.Protocol.dll
+/workspaces/as/bin/Debug/net8.0/NuGet.Versioning.dll
+/workspaces/as/bin/Debug/net8.0/System.CodeDom.dll
+/workspaces/as/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+/workspaces/as/bin/Debug/net8.0/System.Composition.Convention.dll
+/workspaces/as/bin/Debug/net8.0/System.Composition.Hosting.dll
+/workspaces/as/bin/Debug/net8.0/System.Composition.Runtime.dll
+/workspaces/as/bin/Debug/net8.0/System.Composition.TypedParts.dll
+/workspaces/as/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+/workspaces/as/bin/Debug/net8.0/System.Drawing.Common.dll
+/workspaces/as/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+/workspaces/as/bin/Debug/net8.0/System.Memory.Data.dll
+/workspaces/as/bin/Debug/net8.0/System.Reflection.MetadataLoadContext.dll
+/workspaces/as/bin/Debug/net8.0/System.Runtime.Caching.dll
+/workspaces/as/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+/workspaces/as/bin/Debug/net8.0/System.Security.Permissions.dll
+/workspaces/as/bin/Debug/net8.0/System.Windows.Extensions.dll
+/workspaces/as/bin/Debug/net8.0/af/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/ar/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/az/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/bg/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/bn-BD/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/cs/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/da/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/de/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/el/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/es/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/fa/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/fi-FI/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/fr/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/fr-BE/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/he/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/hr/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/hu/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/hy/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/id/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/is/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/it/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/ja/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/ko-KR/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/ku/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/lv/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/ms-MY/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/mt/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/nb/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/nb-NO/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/nl/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/pl/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/pt/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/ro/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/ru/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/sk/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/sl/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/sr/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/sr-Latn/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/sv/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/th-TH/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/tr/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/uk/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/uz-Cyrl-UZ/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/uz-Latn-UZ/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/vi/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-CN/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hans/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hant/Humanizer.resources.dll
+/workspaces/as/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/workspaces/as/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/workspaces/as/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/workspaces/as/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/workspaces/as/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/workspaces/as/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/workspaces/as/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/workspaces/as/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/workspaces/as/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/workspaces/as/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/workspaces/as/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/workspaces/as/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/workspaces/as/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/workspaces/as/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/workspaces/as/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/workspaces/as/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/workspaces/as/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/workspaces/as/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/workspaces/as/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/workspaces/as/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/workspaces/as/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/workspaces/as/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/workspaces/as/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Features.resources.dll
+/workspaces/as/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Scripting.resources.dll
+/workspaces/as/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Scripting.resources.dll
+/workspaces/as/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Scripting.resources.dll
+/workspaces/as/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Scripting.resources.dll
+/workspaces/as/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Scripting.resources.dll
+/workspaces/as/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Scripting.resources.dll
+/workspaces/as/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Scripting.resources.dll
+/workspaces/as/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Scripting.resources.dll
+/workspaces/as/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Scripting.resources.dll
+/workspaces/as/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Scripting.resources.dll
+/workspaces/as/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Scripting.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Scripting.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Scripting.resources.dll
+/workspaces/as/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/workspaces/as/bin/Debug/net8.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+/workspaces/as/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+/workspaces/as/bin/Debug/net8.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/workspaces/as/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/workspaces/as/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/workspaces/as/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/workspaces/as/bin/Debug/net8.0/runtimes/win/lib/net7.0/Microsoft.Win32.SystemEvents.dll
+/workspaces/as/bin/Debug/net8.0/runtimes/win/lib/net7.0/System.Drawing.Common.dll
+/workspaces/as/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+/workspaces/as/bin/Debug/net8.0/runtimes/win/lib/net7.0/System.Security.Cryptography.ProtectedData.dll
+/workspaces/as/bin/Debug/net8.0/runtimes/win/lib/net7.0/System.Windows.Extensions.dll
+/workspaces/as/obj/Debug/net8.0/CMCS.csproj.AssemblyReference.cache
+/workspaces/as/obj/Debug/net8.0/CMCS.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/as/obj/Debug/net8.0/CMCS.AssemblyInfoInputs.cache
+/workspaces/as/obj/Debug/net8.0/CMCS.AssemblyInfo.cs
+/workspaces/as/obj/Debug/net8.0/CMCS.csproj.CoreCompileInputs.cache
+/workspaces/as/obj/Debug/net8.0/CMCS.MvcApplicationPartsAssemblyInfo.cache
+/workspaces/as/obj/Debug/net8.0/CMCS.RazorAssemblyInfo.cache
+/workspaces/as/obj/Debug/net8.0/CMCS.RazorAssemblyInfo.cs
+/workspaces/as/obj/Debug/net8.0/CMCS.sourcelink.json
+/workspaces/as/obj/Debug/net8.0/staticwebassets.build.json
+/workspaces/as/obj/Debug/net8.0/staticwebassets.development.json
+/workspaces/as/obj/Debug/net8.0/staticwebassets/msbuild.CMCS.Microsoft.AspNetCore.StaticWebAssets.props
+/workspaces/as/obj/Debug/net8.0/staticwebassets/msbuild.build.CMCS.props
+/workspaces/as/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.CMCS.props
+/workspaces/as/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.CMCS.props
+/workspaces/as/obj/Debug/net8.0/staticwebassets.pack.json
+/workspaces/as/obj/Debug/net8.0/scopedcss/bundle/CMCS.styles.css
+/workspaces/as/obj/Debug/net8.0/CMCS.csproj.Up2Date
+/workspaces/as/obj/Debug/net8.0/CMCS.dll
+/workspaces/as/obj/Debug/net8.0/refint/CMCS.dll
+/workspaces/as/obj/Debug/net8.0/CMCS.pdb
+/workspaces/as/obj/Debug/net8.0/CMCS.genruntimeconfig.cache
+/workspaces/as/obj/Debug/net8.0/ref/CMCS.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\CMCS.exe
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\CMCS.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\appsettings.json
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\CMCS.staticwebassets.runtime.json
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\CMCS.staticwebassets.endpoints.json
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.Build.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\NuGet.Common.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\NuGet.Configuration.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\NuGet.Frameworks.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\NuGet.LibraryModel.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\NuGet.Packaging.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\NuGet.ProjectModel.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\NuGet.Protocol.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\NuGet.Versioning.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\af\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ar\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\az\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\bg\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\cs\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\da\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\de\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\el\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\es\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\fa\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\fr\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\he\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\hr\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\hu\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\hy\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\id\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\is\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\it\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ja\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ku\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\lv\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\mt\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\nb\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\nl\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pl\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pt\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ro\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ru\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\sk\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\sl\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\sr\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\sv\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\tr\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\uk\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\vi\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\CMCS.csproj.AssemblyReference.cache
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\CMCS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\CMCS.AssemblyInfoInputs.cache
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\CMCS.AssemblyInfo.cs
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\CMCS.csproj.CoreCompileInputs.cache
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\CMCS.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\CMCS.RazorAssemblyInfo.cache
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\CMCS.RazorAssemblyInfo.cs
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\CMCS.sourcelink.json
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\scopedcss\bundle\CMCS.styles.css
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\CMCS.csproj.Up2Date
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\CMCS.dll
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\refint\CMCS.dll
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\CMCS.pdb
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\CMCS.deps.json
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\CMCS.runtimeconfig.json
+C:\Users\Lex\Desktop\set\as\bin\Debug\net8.0\CMCS.pdb
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\CMCS.genruntimeconfig.cache
+C:\Users\Lex\Desktop\set\as\obj\Debug\net8.0\ref\CMCS.dll
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\CMCS.csproj.AssemblyReference.cache
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\CMCS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\CMCS.AssemblyInfoInputs.cache
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\CMCS.AssemblyInfo.cs
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\CMCS.csproj.CoreCompileInputs.cache
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\CMCS.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\CMCS.RazorAssemblyInfo.cache
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\CMCS.RazorAssemblyInfo.cs
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\CMCS.dll
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\refint\CMCS.dll
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\CMCS.pdb
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\appsettings.json
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\CMCS.staticwebassets.runtime.json
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\CMCS.staticwebassets.endpoints.json
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\CMCS.exe
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\CMCS.deps.json
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\CMCS.runtimeconfig.json
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\CMCS.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\CMCS.pdb
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.Build.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\NuGet.Common.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\NuGet.Configuration.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\NuGet.Frameworks.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\NuGet.LibraryModel.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\NuGet.Packaging.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\NuGet.ProjectModel.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\NuGet.Protocol.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\NuGet.Versioning.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\af\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ar\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\az\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\bg\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\cs\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\da\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\de\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\el\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\es\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\fa\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\fr\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\he\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\hr\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\hu\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\hy\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\id\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\is\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\it\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ja\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ku\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\lv\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\mt\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\nb\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\nl\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pl\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pt\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ro\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ru\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\sk\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\sl\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\sr\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\sv\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\tr\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\uk\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\vi\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lex\Desktop\as-master\as-master\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\scopedcss\bundle\CMCS.styles.css
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\CMCS.csproj.Up2Date
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\CMCS.genruntimeconfig.cache
+C:\Users\Lex\Desktop\as-master\as-master\obj\Debug\net8.0\ref\CMCS.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\appsettings.json
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\CMCS.staticwebassets.runtime.json
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\CMCS.staticwebassets.endpoints.json
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\CMCS.exe
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\CMCS.deps.json
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\CMCS.runtimeconfig.json
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\CMCS.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\CMCS.pdb
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Humanizer.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.Build.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\NuGet.Common.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\NuGet.Configuration.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\NuGet.Frameworks.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\NuGet.LibraryModel.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\NuGet.Packaging.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\NuGet.ProjectModel.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\NuGet.Protocol.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\NuGet.Versioning.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\af\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ar\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\az\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\bg\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\cs\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\da\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\de\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\el\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\es\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\fa\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\fr\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\he\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\hr\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\hu\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\hy\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\id\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\is\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\it\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ja\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ku\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\lv\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\mt\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\nb\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\nl\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pl\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pt\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ro\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ru\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\sk\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\sl\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\sr\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\sv\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\tr\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\uk\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\vi\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\CMCS.csproj.AssemblyReference.cache
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\CMCS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\CMCS.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\CMCS.AssemblyInfo.cs
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\CMCS.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\CMCS.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\CMCS.RazorAssemblyInfo.cache
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\CMCS.RazorAssemblyInfo.cs
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\scopedcss\bundle\CMCS.styles.css
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\CMCS.csproj.Up2Date
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\CMCS.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\refint\CMCS.dll
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\CMCS.pdb
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\CMCS.genruntimeconfig.cache
+C:\Users\lab_services_student\Downloads\as-master CMCS\as-master\obj\Debug\net8.0\ref\CMCS.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\appsettings.json
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\CMCS.staticwebassets.runtime.json
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\CMCS.staticwebassets.endpoints.json
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\CMCS.exe
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\CMCS.deps.json
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\CMCS.runtimeconfig.json
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\CMCS.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\CMCS.pdb
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Humanizer.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.Build.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\NuGet.Common.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\NuGet.Configuration.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\NuGet.Frameworks.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\NuGet.LibraryModel.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\NuGet.Packaging.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\NuGet.ProjectModel.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\NuGet.Protocol.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\NuGet.Versioning.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\af\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ar\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\az\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\bg\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\cs\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\da\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\de\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\el\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\es\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\fa\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\fr\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\he\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\hr\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\hu\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\hy\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\id\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\is\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\it\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ja\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ku\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\lv\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\mt\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\nb\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\nl\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pl\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pt\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ro\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ru\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\sk\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\sl\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\sr\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\sv\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\tr\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\uk\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\vi\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\CMCS.csproj.AssemblyReference.cache
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\CMCS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\CMCS.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\CMCS.AssemblyInfo.cs
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\CMCS.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\CMCS.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\CMCS.RazorAssemblyInfo.cache
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\CMCS.RazorAssemblyInfo.cs
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\scopedcss\bundle\CMCS.styles.css
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\CMCS.csproj.Up2Date
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\CMCS.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\refint\CMCS.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\CMCS.pdb
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\CMCS.genruntimeconfig.cache
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\obj\Debug\net8.0\ref\CMCS.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\lab_services_student\Desktop\PROG6212_POEPART2_ST10371850-main1\PROG6212_POEPART2_ST10371850-main\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll

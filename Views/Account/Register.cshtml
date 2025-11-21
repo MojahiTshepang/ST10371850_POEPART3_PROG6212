@@ -1,0 +1,102 @@
+﻿@model CMCS.Models.User
+
+@{
+    ViewData["Title"] = "User Registration";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5">
+            <div class="card shadow-lg rounded-lg border-0">
+                <div class="card-header bg-success text-white text-center rounded-top-lg py-3">
+                    <h1 class="h4 mb-0">Register</h1>
+                </div>
+                <div class="card-body p-4">
+                    <!-- Success Message with Better Styling -->
+                    @if (TempData["SuccessMessage"] != null)
+                    {
+                        <div class="alert alert-success alert-dismissible fade show" role="alert">
+                            <i class="fas fa-info-circle me-2"></i>@TempData["SuccessMessage"]
+                            @if (TempData["SuccessMessage"].ToString().Contains("pending approval"))
+                            {
+                                <div class="mt-2 p-2 bg-warning bg-opacity-10 rounded">
+                                    <small class="text-warning-dark">
+                                        <i class="fas fa-exclamation-triangle me-1"></i>
+                                        <strong>Important:</strong> You cannot login until an Academic Manager approves your account.
+                                        Please contact an existing Academic Manager for approval.
+                                    </small>
+                                </div>
+                            }
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+
+                    <form asp-controller="Account" asp-action="Register" method="post">
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                        <div class="mb-3">
+                            <label for="username" class="form-label">Username</label>
+                            <input type="text" class="form-control rounded-lg" id="username" name="Username" required>
+                            <span asp-validation-for="Username" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email (Optional)</label>
+                            <input type="email" class="form-control rounded-lg" id="email" name="Email">
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Password</label>
+                            <input type="password" class="form-control rounded-lg" id="password" name="Password" required>
+                            <span asp-validation-for="Password" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="confirmPassword" class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control rounded-lg" id="confirmPassword" name="ConfirmPassword" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="Role" class="form-label">Role</label>
+                            <select class="form-control rounded-lg" id="Role" name="Role" required>
+                                <option value="">Select Role</option>
+                                <option value="Lecturer">Lecturer</option>
+                                <option value="ProgrammeCoordinator">Programme Coordinator</option>
+                                <option value="AcademicManager">Academic Manager</option>
+                            </select>
+                            <span asp-validation-for="Role" class="text-danger"></span>
+                            <div class="form-text">
+                                <i class="fas fa-info-circle me-1"></i>
+                                <strong>Lecturers:</strong> Auto-approved<br>
+                                <strong>Programme Coordinators:</strong> Require approval (first one auto-approved)<br>
+                                <strong>Academic Managers:</strong> Require approval (first one auto-approved)
+                            </div>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-success rounded-lg shadow-sm">
+                                <i class="fas fa-user-plus me-2"></i>Register
+                            </button>
+                        </div>
+                    </form>
+                    <div class="mt-3 text-center">
+                        <p class="mb-0">Already have an account? <a href="/Account/Login">Login here</a></p>
+                        <small class="text-muted">
+                            <a href="/Account/DebugUsers" target="_blank">View registered users</a> |
+                            <a href="/Account/PendingUsers" target="_blank">Check pending approvals</a> |
+                            <a href="/Account/ApproveAllUsers">Approve All Users</a>
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,52 @@
+﻿@{
+    ViewData["Title"] = "User Management";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-12">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h3 class="card-title mb-0">
+                        <i class="fas fa-users-cog me-2"></i>User Management
+                    </h3>
+                </div>
+                <div class="card-body">
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <div class="card bg-warning text-dark">
+                                <div class="card-body text-center">
+                                    <h4 class="card-title">@ViewBag.PendingCount</h4>
+                                    <p class="card-text">Users Pending Approval</p>
+                                    <a href="/AcademicManager/ApproveUsers" class="btn btn-dark btn-sm">
+                                        <i class="fas fa-user-check me-1"></i>Manage Approvals
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card bg-success text-white">
+                                <div class="card-body text-center">
+                                    <h4 class="card-title">@ViewBag.ApprovedCount</h4>
+                                    <p class="card-text">Approved Users</p>
+                                    <a href="/Admin/ManageUsers" class="btn btn-light btn-sm">
+                                        <i class="fas fa-users me-1"></i>View All Users
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center">
+                        <a href="/AcademicManager/ApproveUsers" class="btn btn-warning btn-lg me-3">
+                            <i class="fas fa-user-check me-1"></i>Approve Pending Users
+                        </a>
+                        <a href="/AcademicManager/ApproveAllUsers" class="btn btn-success btn-lg">
+                            <i class="fas fa-check-double me-1"></i>Approve All Users
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
